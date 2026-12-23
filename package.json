@@ -1,0 +1,14 @@
+{
+  "name": "asosiy-tv",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@capacitor/core": "^7",
+    "@capacitor/android": "^7",
+    "@capacitor/app": "^7",
+    "@capacitor/filesystem": "^7",
+    "@capacitor-community/keep-awake": "^7",
+    "@capacitor-community/media": "^8"
+  },
+  "devDependencies": { "@capacitor/cli": "^7" }
+}

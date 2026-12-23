@@ -1,0 +1,6 @@
+{
+  "appId": "uz.asosiy.tv",
+  "appName": "Asosiy TV",
+  "webDir": "www",
+  "android": { "allowMixedContent": true, "adjustMarginsForEdgeToEdge": "auto" }
+}
